@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Personajes Minecraft</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Haz clic en un personaje de Minecraft</h1>
+  <h2>¡Para hacer magia!</h2>
+
+  <div class="character-container">
+    <!-- Puedes cambiar los personajes por otros URLs si lo deseas -->
+    <img src="https://i.redd.it/b5qykgkthyq51.png"
+         alt="Steve" class="character" onclick="openModal3()">
+    <img src="https://s.namemc.com/3d/skin/body.png?id=f0568760b007fe25&model=slim&width=308&height=308"
+         alt="Alex" class="character" onclick="openModal2()">
+    <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/f/fa/Alex_BE.png"
+         alt="Zombie" class="character" onclick="openModal()">
+  </div>
+
+  <!-- Ventana emergente -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <h4>Puedes crear un jardín de hongos 🍄</h4>
+      <textarea name="" id="">player.onChat("Jardin", function () {
+    blocks.fill(
+        PODZOL,
+        pos(-3, -1, -3),
+        pos(3, -1, 3),
+        FillOperation.Replace
+    )
+    blocks.fill(
+        RED_MUSHROOM,
+        pos(-3, 0, -3),
+        pos(3, 0, 3),
+        FillOperation.Replace
+    )
+})
+</textarea>
+    </div>
+  </div>
+
+    <!-- Ventana emergente -->
+  <div id="modal2" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <h4>Visita mis casas 🏠</h4>
+      <textarea name="" id="">
+player.onChat("casa2", function () {
+    player.teleport(world(780, 4, 1465))
+    player.say("Es mi segunda casa.")
+})
+player.onChat("casa1", function () {
+    player.teleport(world(802, 4, 1548))
+    player.say("Es mi primer casa.")
+})
+player.onChat("casa3", function () {
+    player.teleport(world(685, 4, 1376))
+    player.say("Es mi tercer casa.")
+})
+player.say("Hola amigo. Déjame mostrarte mis 3 casas...")
+player.say("Para ir allá escribe alguno de los comandos: casa1 casa2 o casa3")
+
+      </textarea>
+    </div>
+  </div>
+
+   <!-- Ventana emergente -->
+  <div id="modal3" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <h4>Genera un cerdito 🐷o un lobo 🐺</h4>
+      <h3>Realizalo en bloques ¡Tú puedes!</h3>
+    </div>
+  </div>
+
+  <script>
+    function openModal() {
+      document.getElementById("modal").style.display = "block";
+    }
+     function openModal2() {
+      document.getElementById("modal2").style.display = "block";
+    }
+  function openModal3() {
+      document.getElementById("modal3").style.display = "block";
+    }
+    function closeModal() {
+      document.getElementById("modal").style.display = "none";
+            document.getElementById("modal2").style.display = "none";
+
+                  document.getElementById("modal3").style.display = "none";
+
+    }
+  </script>
+    <h2>¡Programar nunca fue tan divertido!</h2>
+
+</body>
+</html>
